@@ -1,4 +1,4 @@
-# myCart – Shopping Cart Application
+# my-cart – Shopping Cart Application
 
 A responsive e-commerce shopping cart application built using React and Tailwind CSS. This project allows users to browse products, add items to their cart, manage product quantities, and calculate the total cart amount.
 
@@ -63,7 +63,7 @@ A responsive e-commerce shopping cart application built using React and Tailwind
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/mayukhbuilds/myCart.git
+git clone https://github.com/mayukhbuilds/my-cart
 ```
 
 ### 2. Navigate to the project directory
