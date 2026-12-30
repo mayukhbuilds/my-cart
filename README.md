@@ -162,4 +162,12 @@ myCart/
 
 **Mayukh Rajbanshi**
 
-GitHub: [@mayukhbuilds](https://github.com/mayukhbuilds)
+- GitHub: https://github.com/mayukhbuilds
+- Project Repository: https://github.com/mayukhbuilds/my-cart
+- Live Demo: https://my-cart-eta.vercel.app/
+
+## Live Demo
+
+**Live Website:** https://my-cart-eta.vercel.app/
+
+**GitHub Repository:** https://github.com/mayukhbuilds/my-cart
